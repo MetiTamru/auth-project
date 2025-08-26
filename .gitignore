@@ -1,0 +1,4 @@
+.vscode/
+auth-test.exe
+go.work
+go.work.sum
